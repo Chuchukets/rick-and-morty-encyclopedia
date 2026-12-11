@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rick and Morty — Енциклопедія</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <div id="root"></div>
+
+  <!-- React: бібліотека для створення інтерфейсу -->
+  <script src="https://unpkg.com/react@18.2.0/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18.2.0/umd/react-dom.development.js"></script>
+
+  <!-- Babel перетворює JSX на звичайний JavaScript у браузері -->
+  <script src="https://unpkg.com/@babel/standalone@7.25.9/babel.min.js"></script>
+
+  <!-- Звичайні JavaScript-файли без JSX -->
+  <script src="src/services/api.js"></script>
+  <script src="src/services/storage.js"></script>
+
+  <!-- JSX-компоненти підключені окремими файлами -->
+  <script type="text/babel" data-presets="react" src="src/components/StateMessage.jsx"></script>
+  <script type="text/babel" data-presets="react" src="src/components/Header.jsx"></script>
+  <script type="text/babel" data-presets="react" src="src/components/Pagination.jsx"></script>
+  <script type="text/babel" data-presets="react" src="src/components/CharacterCard.jsx"></script>
+  <script type="text/babel" data-presets="react" src="src/components/FanCharacterForm.jsx"></script>
+  <script type="text/babel" data-presets="react" src="src/components/CharacterDetails.jsx"></script>
+
+  <!-- Сторінки та головний компонент -->
+  <script type="text/babel" data-presets="react" src="src/pages/CharactersPage.jsx"></script>
+  <script type="text/babel" data-presets="react" src="src/pages/LocationsPage.jsx"></script>
+  <script type="text/babel" data-presets="react" src="src/pages/EpisodesPage.jsx"></script>
+  <script type="text/babel" data-presets="react" src="src/pages/FavoritesPage.jsx"></script>
+  <script type="text/babel" data-presets="react" src="src/app.jsx"></script>
+</body>
+</html>
